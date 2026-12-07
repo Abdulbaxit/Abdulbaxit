@@ -1,29 +1,30 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
-  <img alt="Abdul Basit — Software Engineer · AI systems and production backends" src="assets/banner-light.png" />
+  <img alt="Abdul Basit — Software Engineer · Code that thinks. Systems that scale." src="assets/banner-light.png" />
 </picture>
 
 ## About
 
-Software Engineer based in Lahore, Pakistan. I build AI systems and the backends
-that carry them into production — LLM pipelines, multi-tenant APIs, background-job
-infrastructure — along with the full-stack applications on top of them.
+Software Engineer based in Lahore, Pakistan. I build AI products and the backends
+that carry them into production: AI voice agents, RAG and LLM apps, evaluation
+pipelines, multi-tenant APIs and background jobs, along with the full-stack apps on top.
 
-Currently building **[Implement AI](https://implementai.io)** at Techanzy, and
-client platforms at [Voltade](https://voltade.com/) part-time.
+Most recently I built AI voice agents and backend APIs for **[Implement AI](https://implementai.io)**,
+a UK company whose AI workers handle calls and emails for 120+ businesses.
 
 ## Selected work
 
 | Project | Context | Outcome |
 |---|---|---|
-| **[Implement AI](https://abdulbaxit.github.io/work/implement-ai/)** | AI SaaS platform · Techanzy | Multi-tenant APIs and background jobs, shipped via Docker and GitHub Actions |
+| **[Implement AI](https://abdulbaxit.github.io/work/implement-ai/)** | AI workforce platform · Techanzy | AI voice agents on Vapi and Twilio that book through Cal.com; multi-tenant APIs and background jobs |
 | **[Legiflow](https://abdulbaxit.github.io/work/legiflow/)** | AI for legal documents · Devsarch | 40% less manual review time; answers come only from the case file in scope |
 | **[LLM Evaluator](https://abdulbaxit.github.io/work/llm-evaluator/)** | Model evaluation · client: Turing | Grades tool-calling models on database state, not on transcripts |
 | **[Talkspresso](https://abdulbaxit.github.io/work/talkspresso/)** | Booking and payments platform | Built and shipped end to end as the only developer |
 | **[Happy Fish](https://abdulbaxit.github.io/work/happy-fish/)** | Client platform · Voltade | Customer and subscription management, live in production |
-| **[The Doorman Game](https://github.com/Abdulbaxit/club-gatekeeper-ai)** | Personal project · FastAPI · React | Two LLM agents: a doorman you must talk your way past, and a hidden judge that scores you |
+| **[The Doorman Game](https://github.com/Abdulbaxit/club-gatekeeper-ai)** | Open source · FastAPI · React | Multi-agent LLM game: a doorman you must talk your way past, and a hidden LLM judge that scores you |
+| **[Barkley](https://github.com/Abdulbaxit/barkley)** | Open source · Swift · macOS | Claude Code companion: live agent status and permission prompts on the MacBook Touch Bar; five releases on Homebrew |
 
-Seven case studies → **[abdulbaxit.github.io](https://abdulbaxit.github.io/#works)**
+Case studies → **[abdulbaxit.github.io](https://abdulbaxit.github.io/#works)**
 
 ## Latest notes
 
@@ -39,6 +40,10 @@ Seven case studies → **[abdulbaxit.github.io](https://abdulbaxit.github.io/#wo
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Vapi](https://img.shields.io/badge/Vapi-5DFECA?style=flat-square&logoColor=black)
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-3C873A?style=flat-square&logo=node.js&logoColor=white)
 
